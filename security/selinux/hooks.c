@@ -334,7 +334,7 @@ static void superblock_free_security(struct super_block *sb)
 	kfree(sbsec);
 }
 
-static int inode_doinit_with_dentry(struct inode *inode, struct dentry *opt_dentry);
+int inode_doinit_with_dentry(struct inode *inode, struct dentry *opt_dentry);
 
 static inline int inode_doinit(struct inode *inode)
 {
